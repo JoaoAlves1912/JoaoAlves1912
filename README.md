@@ -16,18 +16,44 @@ Curitiba, Paraná · Brasil
 Graduado em Análise e Desenvolvimento de Sistemas pelo Senac e cursando Desenvolvimento Full Stack pela Estácio. Tenho experiência profissional em tecnologia na Celepar e na Fomento Paraná, com atuação em suporte técnico, desenvolvimento e manutenção de sistemas corporativos.
 
 Minha experiência com desenvolvimento envolve Java, ajustes de interfaces, implementação e validação de regras de negócio, consultas SQL e relatórios. Em projetos acadêmicos e estudos, amplio minha prática com aplicações web e APIs REST.
-
 ## Tech stack
 
-**Experiência profissional** · Java, JavaScript, jQuery, Struts, Tiles, Hibernate, SQL, Oracle, Maven, Eclipse, Git e GitLab.
+**Experiência profissional**
 
-**Projetos acadêmicos e estudos**
+Java · JavaScript · jQuery · Struts · Tiles · Hibernate · SQL · Oracle · Maven · Eclipse · Git · GitLab
 
-- **Linguagens:** JavaScript · TypeScript · PHP · Python · SQL
-- **Frontend:** HTML5 · CSS3 · React · Next.js · Angular · Bootstrap
-- **Backend:** Node.js · Express · Laravel
-- **Databases:** MySQL · MongoDB
-- **Tools:** Git · GitHub · Docker · VS Code · WSL
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <strong>Languages</strong>
+        <br><br>
+        <img src="https://skillicons.dev/icons?i=java,js,ts,php,py&theme=dark" height="42" alt="Languages" />
+      </td>
+      <td align="center" width="50%">
+        <strong>Frontend</strong>
+        <br><br>
+        <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,angular,bootstrap&theme=dark" height="42" alt="Frontend" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <strong>Backend & Databases</strong>
+        <br><br>
+        <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,mysql,mongodb&theme=dark" height="42" alt="Backend and Databases" />
+      </td>
+      <td align="center" width="50%">
+        <strong>Development tools</strong>
+        <br><br>
+        <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,maven,eclipse,vscode,linux&theme=dark&perline=4" height="92" alt="Development tools" />
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=JoaoAlves1912&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most Used Languages" height="170" />
+</div>
 
 ## Featured projects
 
