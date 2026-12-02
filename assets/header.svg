@@ -1,12 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 156" role="img" aria-labelledby="title desc">
-<title id="title">Full Stack Developer</title><desc id="desc">Java, Web e bancos de dados</desc>
-<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#26374a" stroke-width="0.7"/></pattern></defs>
-<rect x="0.5" y="0.5" width="719" height="155" rx="10" fill="#101923" stroke="#40546b"/>
-<rect x="485" y="12" width="223" height="132" rx="6" fill="url(#grid)"/>
-<path d="M493 123H530V105H552 M620 29H665V49H698" fill="none" stroke="#427fcb" stroke-width="1.5"/>
-<g fill="#63a6ff"><circle cx="493" cy="123" r="3"/><circle cx="698" cy="49" r="3"/><rect x="30" y="25" width="30" height="3" rx="1.5"/></g>
-<text x="30" y="48" font-family="monospace" font-size="12" letter-spacing="2" fill="#a8b8ca">DEVELOPER PROFILE</text>
-<text x="28" y="90" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#f1f5f9">Full Stack Developer</text>
-<text x="30" y="124" font-family="monospace" font-size="14" letter-spacing="1" fill="#63a6ff">JAVA / WEB / DATABASES</text>
-<path d="M564 58L542 78L564 98 M630 58L652 78L630 98 M608 47L584 109" stroke="#63a6ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
+<title id="title">Full Stack Developer</title><desc id="desc">Developer profile — Java, Web, Databases. Animated interconnected blue circuits.</desc>
+<defs>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#293d50" stroke-width=".65"/></pattern>
+<linearGradient id="fade"><stop stop-color="#111b25"/><stop offset="1" stop-color="#111b25" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<clipPath id="clip"><rect x="2" y="2" width="996" height="216" rx="10"/></clipPath>
+<path id="p1" d="M22 24H270V39H565V24H870V32H930V63H980"/>
+<path id="p2" d="M22 194H290V181H590V199H700V167H755H830V199H943V191H980"/>
+<path id="p3" d="M560 106H620V75H680V50H710H760V83H790"/>
+<path id="p4" d="M870 32H930V63V105H980V191H943V168H900"/>
+<path id="p5" d="M700 199V167H740V150H780"/>
+<path id="p6" d="M620 75V135H660V167H755"/>
+<path id="p7" d="M730 24V50H760V83H790"/>
+<g id="pulse"><circle r="6" fill="#58a6ff" opacity=".65" filter="url(#glow)"/><circle r="2.8" fill="#a5d6ff"/></g>
+<g id="small"><circle r="2" fill="#85bfff"/></g>
+</defs>
+<rect x="2" y="2" width="996" height="216" rx="10" fill="#111b25" stroke="#415364"/>
+<g clip-path="url(#clip)">
+<rect x="570" width="430" height="220" fill="url(#grid)" opacity=".65"/><rect x="560" width="120" height="220" fill="url(#fade)"/>
+<g fill="none" stroke="#315879" stroke-width="1.2"><use xlink:href="#p1"/><use xlink:href="#p2"/><use xlink:href="#p3"/><use xlink:href="#p4"/><use xlink:href="#p5"/><use xlink:href="#p6"/><use xlink:href="#p7"/></g>
+<g fill="none" stroke="#58a6ff" stroke-width="2" stroke-dasharray="18 1082" opacity=".55">
+<use xlink:href="#p1"><animate attributeName="stroke-dashoffset" from="0" to="-1100" dur="14s" repeatCount="indefinite"/></use><use xlink:href="#p2"><animate attributeName="stroke-dashoffset" from="0" to="-1100" dur="12s" repeatCount="indefinite"/></use><use xlink:href="#p3" stroke-dasharray="18 682"><animate attributeName="stroke-dashoffset" from="0" to="-700" dur="9s" repeatCount="indefinite"/></use></g>
+<g stroke="#68a7f7" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M805 82L775 110L805 138 M860 67L835 153 M888 82L918 110L888 138"/><animate attributeName="opacity" values=".75;1;.75" dur="5s" repeatCount="indefinite"/></g>
+<use xlink:href="#pulse"><animateMotion dur="14s" begin="-0s" repeatCount="indefinite"><mpath xlink:href="#p1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.95;1" dur="14s" begin="-0s" repeatCount="indefinite"/></use>
+<use xlink:href="#small"><animateMotion dur="14s" begin="-7s" repeatCount="indefinite"><mpath xlink:href="#p1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.95;1" dur="14s" begin="-7s" repeatCount="indefinite"/></use>
+<use xlink:href="#pulse"><animateMotion dur="12s" begin="-0s" repeatCount="indefinite"><mpath xlink:href="#p2"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.95;1" dur="12s" begin="-0s" repeatCount="indefinite"/></use>
+<use xlink:href="#small"><animateMotion dur="12s" begin="-4s" repeatCount="indefinite"><mpath xlink:href="#p2"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.95;1" dur="12s" begin="-4s" repeatCount="indefinite"/></use>
+<use xlink:href="#small"><animateMotion dur="12s" begin="-8s" repeatCount="indefinite"><mpath xlink:href="#p2"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.95;1" dur="12s" begin="-8s" repeatCount="indefinite"/></use>
+<use xlink:href="#pulse"><animateMotion dur="5s" begin="-0s" repeatCount="indefinite"><mpath xlink:href="#p3"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.95;1" dur="5s" begin="-0s" repeatCount="indefinite"/></use>
+<use xlink:href="#small"><animateMotion dur="5s" begin="-2.5s" repeatCount="indefinite"><mpath xlink:href="#p3"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.95;1" dur="5s" begin="-2.5s" repeatCount="indefinite"/></use>
+<use xlink:href="#pulse"><animateMotion dur="7s" begin="-0s" repeatCount="indefinite"><mpath xlink:href="#p4"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.95;1" dur="7s" begin="-0s" repeatCount="indefinite"/></use>
+<use xlink:href="#small"><animateMotion dur="7s" begin="-3s" repeatCount="indefinite"><mpath xlink:href="#p4"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.95;1" dur="7s" begin="-3s" repeatCount="indefinite"/></use>
+<use xlink:href="#pulse"><animateMotion dur="4s" begin="-0s" repeatCount="indefinite"><mpath xlink:href="#p5"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.95;1" dur="4s" begin="-0s" repeatCount="indefinite"/></use>
+<use xlink:href="#small"><animateMotion dur="5s" begin="-1s" repeatCount="indefinite"><mpath xlink:href="#p6"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.95;1" dur="5s" begin="-1s" repeatCount="indefinite"/></use>
+<use xlink:href="#small"><animateMotion dur="4s" begin="-2s" repeatCount="indefinite"><mpath xlink:href="#p7"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.95;1" dur="4s" begin="-2s" repeatCount="indefinite"/></use>
+<circle cx="730" cy="24" r="3" fill="#58a6ff"><animate attributeName="opacity" values=".2;.9;.2" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="620" cy="75" r="3" fill="#58a6ff"><animate attributeName="opacity" values=".2;.9;.2" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="755" cy="167" r="3" fill="#58a6ff"><animate attributeName="opacity" values=".2;.9;.2" dur="3.5s" repeatCount="indefinite"/></circle>
+<circle cx="930" cy="63" r="3" fill="#58a6ff"><animate attributeName="opacity" values=".2;.9;.2" dur="2.5s" repeatCount="indefinite"/></circle>
+<rect x="43" y="47" width="39" height="4" rx="2" fill="#68a7f7"><animate attributeName="opacity" values=".7;1;.7" dur="6s" repeatCount="indefinite"/></rect>
+<text x="43" y="80" font-family="monospace" font-size="14" letter-spacing="3" fill="#adbac7">DEVELOPER PROFILE</text>
+<text x="40" y="143" font-family="Arial, sans-serif" font-weight="700" font-size="47" fill="#e6edf3">Full Stack Developer</text>
+<text x="43" y="170" font-family="monospace" font-size="16" letter-spacing="1.7" fill="#68a7f7">JAVA / WEB / DATABASES</text>
+</g></svg>
