@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 156" role="img" aria-labelledby="title desc">
+<title id="title">Full Stack Developer</title><desc id="desc">Java, Web e bancos de dados</desc>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#26374a" stroke-width="0.7"/></pattern></defs>
+<rect x="0.5" y="0.5" width="719" height="155" rx="10" fill="#101923" stroke="#40546b"/>
+<rect x="485" y="12" width="223" height="132" rx="6" fill="url(#grid)"/>
+<path d="M493 123H530V105H552 M620 29H665V49H698" fill="none" stroke="#427fcb" stroke-width="1.5"/>
+<g fill="#63a6ff"><circle cx="493" cy="123" r="3"/><circle cx="698" cy="49" r="3"/><rect x="30" y="25" width="30" height="3" rx="1.5"/></g>
+<text x="30" y="48" font-family="monospace" font-size="12" letter-spacing="2" fill="#a8b8ca">DEVELOPER PROFILE</text>
+<text x="28" y="90" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#f1f5f9">Full Stack Developer</text>
+<text x="30" y="124" font-family="monospace" font-size="14" letter-spacing="1" fill="#63a6ff">JAVA / WEB / DATABASES</text>
+<path d="M564 58L542 78L564 98 M630 58L652 78L630 98 M608 47L584 109" stroke="#63a6ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
