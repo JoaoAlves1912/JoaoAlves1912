@@ -1,6 +1,6 @@
-# João Alves
-
 <img src="assets/header.svg" alt="Full Stack Developer — Java, Web e bancos de dados" width="100%" />
+
+# João Alves
 
 Desenvolvimento de sistemas corporativos, aplicações web e integração com bancos de dados.
 
@@ -11,17 +11,14 @@ Desenvolvimento de sistemas corporativos, aplicações web e integração com ba
 
 Curitiba, Paraná · Brasil
 
-## About me
-
-Graduado em Análise e Desenvolvimento de Sistemas e Desenvolvimento Full Stack. Tenho experiência profissional em tecnologia, desenvolvimento e manutenção de sistemas corporativos.
-
-Minha experiência com desenvolvimento envolve Java, ajustes de interfaces, implementação e validação de regras de negócio, consultas SQL e relatórios. Em projetos acadêmicos e estudos, amplio minha prática com aplicações web e APIs REST.
 ## Tech stack
 
 **Experiência profissional**
 
-Java · JavaScript · jQuery · Struts · Tiles · Hibernate · SQL · Oracle · Maven · Eclipse · Git · GitLab
+`Java` · `JavaScript` · `jQuery` · `Struts` · `Tiles` · `Hibernate` · `SQL` · `Oracle` · `Maven` · `Eclipse` · `Git` · `GitLab`
 
+
+**Experiência pessoais e acadêmicas**
 <div align="center">
   <table>
     <tr>
