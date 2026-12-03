@@ -13,7 +13,7 @@ Curitiba, Paraná · Brasil
 
 ## About me
 
-Graduado em Análise e Desenvolvimento de Sistemas pelo Senac e cursando Desenvolvimento Full Stack pela Estácio. Tenho experiência profissional em tecnologia na Celepar e na Fomento Paraná, com atuação em suporte técnico, desenvolvimento e manutenção de sistemas corporativos.
+Graduado em Análise e Desenvolvimento de Sistemas e Desenvolvimento Full Stack. Tenho experiência profissional em tecnologia, desenvolvimento e manutenção de sistemas corporativos.
 
 Minha experiência com desenvolvimento envolve Java, ajustes de interfaces, implementação e validação de regras de negócio, consultas SQL e relatórios. Em projetos acadêmicos e estudos, amplio minha prática com aplicações web e APIs REST.
 ## Tech stack
